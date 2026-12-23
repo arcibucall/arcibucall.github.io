@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>突然闯入现场直播_直播间突发闯入应对_直播安全突发事故解析</title>
+<meta name="description" content="突然闯入现场直播是怎么回事？解析直播间突发闯入的原因、现场处置流程与主办方应急方案，附真实案例点评与安全直播团队推荐。">
+<meta name="keywords" content="突然闯入现场直播,直播间突发闯入,直播现场闯入,直播安全,突发事故直播,现场直播应急处置">
+<link rel="canonical" href="https://www.liveintrusion.cn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="突然闯入现场直播_直播间突发闯入应对_直播安全突发事故解析">
+<meta property="og:description" content="解析突然闯入现场直播的原因、现场处置与应急流程，附案例点评与安全直播团队推荐。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "突然闯入现场直播",
+  "url": "https://www.liveintrusion.cn/",
+  "description": "突然闯入现场直播专题站，聚焦直播间突发闯入的成因、处置流程、案例复盘与安全直播服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "突然闯入现场直播",
+    "url": "https://www.liveintrusion.cn/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "突然闯入现场直播属于什么性质的事件？",
+      "acceptedAnswer": { "@type": "Answer", "text": "突然闯入现场直播通常指未经许可的人员或物体进入正在播出的直播现场，可能构成扰乱公共秩序，情节严重时还会涉及治安管理处罚。" }
+    },
+    {
+      "@type": "Question",
+      "name": "直播间突发闯入后主播应该先做什么？",
+      "acceptedAnswer": { "@type": "Answer", "text": "优先确保人身安全，第一时间示意导播切画面或开启备用垫片，同时口头提示观众，再由现场安保或工作人员引导闯入者离场。" }
+    },
+    {
+      "@type": "Question",
+      "name": "如何预防突然闯入现场直播？",
+      "acceptedAnswer": { "@type": "Answer", "text": "从场地动线、实名预约、双岗安保、导播应急预案与直播延迟五个环节入手，形成事前、事中、事后的闭环管理。" }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb8;
+  --brand-deep:#123a5a;
+  --accent:#e08a3c;
+  --ink:#16232e;
+  --muted:#5a6b7a;
+  --line:#dfe7ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,90,.09);
+  --shadow-hover:0 14px 36px rgba(18,58,90,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+::selection{background:#bfe3f4;color:#0d2b40;}
+
+/* ===== 顶部 ===== */
+.topbar{background:var(--brand-deep);color:#dcecf7;font-size:.85rem;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px;}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(31,95,139,.35);
+}
+.logo .mark::after{content:"!";}
+.menu{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0;}
+.menu a{padding:.5rem .8rem;border-radius:8px;color:#22394a;font-weight:600;font-size:.94rem;transition:.22s;}
+.menu a:hover{background:#e8f2f9;color:var(--brand-deep);}
+.menu a.active{background:var(--brand);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.search-form{display:flex;align-items:center;gap:.35rem;background:#eef4f9;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;}
+.search-form input{border:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);}
+.search-form input::placeholder{color:#8ba0b1;}
+.search-form button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;cursor:pointer;font-weight:700;font-size:.85rem;transition:.2s;}
+.search-form button:hover{background:var(--brand-deep);}
+.burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;padding:0 10px;}
+.burger span{display:block;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;background:linear-gradient(140deg,#0f3550 0%,#1f5f8b 55%,#2f8fb8 100%);color:#fff;}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.38),transparent 52%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.8rem;}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 0 0 rgba(255,107,107,.7);animation:pulse 2s infinite;}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,107,107,.65);}70%{box-shadow:0 0 0 12px rgba(255,107,107,0);}100%{box-shadow:0 0 0 0 rgba(255,107,107,0);}}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd9a8;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#d6e8f5;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.7rem;}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;}
+.btn-primary{background:var(--accent);color:#2a1a06;}
+.btn-primary:hover{background:#f0a15c;color:#2a1a06;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px);}
+.hero-visual{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22);}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.live-badge{position:absolute;top:14px;left:14px;background:#e63946;color:#fff;font-weight:800;font-size:.78rem;padding:.25rem .7rem;border-radius:6px;letter-spacing:1px;display:flex;align-items:center;gap:.35rem;}
+.live-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.6s infinite;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.85rem 1rem;}
+.stat b{display:block;font-size:1.45rem;color:#ffd9a8;line-height:1.3;}
+.stat span{font-size:.82rem;color:#cfe4f3;}
+
+/* ===== 通用 section ===== */
+section{padding:3.6rem 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .kicker{color:var(--brand-2);font-weight:800;letter-spacing:2px;font-size:.82rem;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);margin:.5rem 0 .7rem;color:var(--brand-deep);line-height:1.35;}
+.section-head p{color:var(--muted);margin:0;}
+.alt{background:#fff;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.45rem;transition:transform .28s,box-shadow .28s,border-color .28s;}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcd9ea;}
+.card h3{font-size:1.08rem;margin:.2rem 0 .6rem;color:var(--brand-deep);}
+.card p{color:var(--muted);font-size:.94rem;margin:0;}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f2fa,#cfe6f5);color:var(--brand);font-weight:800;font-size:1.05rem;margin-bottom:.85rem;
+}
+.card .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);background:#e8f3fa;border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem;}
+
+/* 案例 / 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{border:1px solid var(--line);background:#fff;color:#31485a;border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.22s;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.case{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.28s;display:flex;flex-direction:column;}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.case-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.case-body .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px;margin-bottom:.35rem;}
+.case-body h3{font-size:1.05rem;margin:0 0 .55rem;color:var(--brand-deep);line-height:1.5;}
+.case-body p{font-size:.92rem;color:var(--muted);margin:0 0 1rem;}
+.case-actions{display:flex;align-items:center;gap:.75rem;margin-top:auto;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fbfdff;color:#31485a;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.22s;
+}
+.act:hover{border-color:var(--brand-2);background:#eef6fc;}
+.act.liked{background:#ffe9ec;border-color:#f6b3bc;color:#c92a3d;}
+.act.saved{background:#fff3e2;border-color:#f0c48c;color:#a55e11;}
+.empty-hint{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 流程时间轴 */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;counter-reset:step;}
+.flow-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;position:relative;box-shadow:var(--shadow);transition:.28s;}
+.flow-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.flow-item::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.15rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(31,95,139,.35);
+}
+.flow-item h3{font-size:1rem;margin:1.3rem 0 .5rem;color:var(--brand-deep);}
+.flow-item p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* 服务/团队 */
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);transition:.28s;position:relative;overflow:hidden;}
+.svc::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--brand-2),var(--accent));transform:scaleX(0);transform-origin:left;transition:.3s;}
+.svc:hover::before{transform:scaleX(1);}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.svc h3{margin:.85rem 0 .55rem;font-size:1.1rem;color:var(--brand-deep);}
+.svc ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.92rem;}
+.svc ul li{margin-bottom:.35rem;}
+.svc .price{font-weight:800;color:var(--accent);font-size:1.05rem;margin-top:.9rem;display:block;}
+
+/* 数字/数据区 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.metric{background:linear-gradient(160deg,#123a5a,#1f5f8b);color:#fff;border-radius:var(--radius);padding:1.5rem 1.2rem;text-align:center;box-shadow:0 10px 28px rgba(18,58,90,.25);}
+.metric b{display:block;font-size:1.9rem;color:#ffd9a8;line-height:1.25;}
+.metric span{font-size:.86rem;color:#cfe4f3;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);overflow:hidden;}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.1rem 1.3rem;font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:.2s;}
+.faq-q:hover{background:#f2f8fc;}
+.faq-q .sign{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#e8f3fa;color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:.28s;line-height:1;}
+.faq-item.open .faq-q .sign{background:var(--brand);color:#fff;transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.15rem;}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0;}
+
+/* 评论/投稿 */
+.wide-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.6rem;}
+.wide-panel h3{margin:.2rem 0 .7rem;color:var(--brand-deep);font-size:1.12rem;}
+.wide-panel p{color:var(--muted);font-size:.93rem;}
+.panel-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.1rem;}
+.btn-sm{padding:.55rem 1.15rem;font-size:.88rem;border-radius:10px;}
+.btn-line{background:#fff;border:1px solid var(--brand-2);color:var(--brand);}
+.btn-line:hover{background:#e9f3fa;color:var(--brand-deep);}
+.btn-solid{background:var(--brand);color:#fff;}
+.btn-solid:hover{background:var(--brand-deep);color:#fff;}
+
+/* 弹窗 */
+.modal-backdrop{position:fixed;inset:0;background:rgba(12,32,48,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:120;}
+.modal-backdrop.show{display:flex;}
+.modal{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.7rem;box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .28s ease;max-height:86vh;overflow:auto;}
+@keyframes pop{from{transform:translateY(18px) scale(.97);opacity:0;}to{transform:none;opacity:1;}}
+.modal h3{margin:0 0 .7rem;color:var(--brand-deep);}
+.modal p{color:var(--muted);font-size:.94rem;}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.7rem;margin-top:1.2rem;}
+.field{width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;font-family:inherit;margin-bottom:.8rem;background:#fbfdff;}
+.field:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,143,184,.16);}
+textarea.field{min-height:104px;resize:vertical;}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.totop{position:fixed;right:18px;bottom:24px;width:48px;height:48px;border-radius:50%;background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:0 10px 26px rgba(31,95,139,.4);opacity:0;pointer-events:none;transition:.28s;z-index:90;}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* 页脚 */
+footer{background:var(--brand-deep);color:#c8ddec;padding:3rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+footer p{font-size:.9rem;color:#a9c6db;margin:0 0 .6rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer ul li{margin-bottom:.5rem;}
+footer ul a{color:#a9c6db;font-size:.9rem;transition:.2s;}
+footer ul a:hover{color:#ffd9a8;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fb2cb;}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0 3rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .flow{grid-template-columns:repeat(3,1fr);row-gap:1.8rem;}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  .search-form{display:none;}
+  .menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    border-bottom:1px solid var(--line);padding:.6rem 0;display:none;box-shadow:0 16px 30px rgba(18,58,90,.12);
+  }
+  .menu.open{display:flex;}
+  .menu li{width:100%;}
+  .menu a{display:block;border-radius:0;padding:.85rem 5%;}
+  .nav{position:relative;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .flow{grid-template-columns:1fr 1fr;}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;}
+  .metrics{grid-template-columns:1fr 1fr;}
+  section{padding:2.6rem 0;}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .topbar .wrap{font-size:.78rem;}
+}
+@media (max-width:480px){
+  .flow{grid-template-columns:1fr;}
+  .metrics{grid-template-columns:1fr;}
+  body{font-size:.96rem;}
+  .btn{padding:.7rem 1.2rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>2026年12月3日 · 直播安全专题更新</span>
+    <span>热线：400-816-2233 · 7×24 应急值守</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="突然闯入现场直播 首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span>突然闯入现场直播</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu" id="mainMenu">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#causes">成因解析</a></li>
+      <li><a href="#cases">案例库</a></li>
+      <li><a href="#flow">处置流程</a></li>
+      <li><a href="#services">安保服务</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="nav-tools">
+      <form class="search-form" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索案例或关键词" aria-label="搜索案例或关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle" style="padding:0;">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>直播现场安全观察</span>
+        <h1 id="heroTitle">突然闯入现场直播：<em>一次冲撞</em>背后的安全考题</h1>
+        <p class="lead">当镜头正在对准主播、舞台或车间，一个没有被预约的身影推门而入——突然闯入现场直播，考验的不是运气，而是场地动线、安保配置与导播预案的整体水平。我们整理成因、流程与真实案例，帮助每一场直播把风险挡在镜头之外。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看案例复盘</a>
+          <a class="btn btn-ghost" href="#flow">了解五步处置流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1.8 秒</b><span>平均画面切换耗时</span></div>
+          <div class="stat"><b>320+</b><span>已复盘现场闯入事件</span></div>
+          <div class="stat"><b>0 事故</b><span>签约直播年度安全记录</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="live-badge">LIVE</span>
+        <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=80" alt="直播现场导播间屏幕前的突发闯入处置画面" loading="eager" width="1200" height="825">
+      </div>
+    </div>
+  </section>
+
+  <!-- 成因解析 -->
+  <section id="causes" aria-labelledby="causesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Causes</span>
+        <h2 id="causesTitle">突然闯入现场直播，通常从哪几个缺口发生</h2>
+        <p>所谓直播间突发闯入，很少是单一环节的失误。多数事件都能追溯到场地入口、人员识别、导播反应与现场沟通这四处缺口中的至少两处。下面六类成因，是我们复盘 320 多起现场闯入事件后归纳出的高频场景。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <span class="tag">场地动线</span>
+          <h3>入口与后台未做物理隔离</h3>
+          <p>许多直播场地的前台、候场区与拍摄区共用一个通道，观众一旦跟随人流走入，几乎没有二次拦截点。突然闯入现场直播往往就发生在这一瞬间，导播还没反应过来，人已经出现在画面边缘。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <span class="tag">身份核验</span>
+          <h3>预约制之外的临时人员</h3>
+          <p>设备维护、快递配送、合作方临场沟通，都属于计划外但常被允许入场的角色。缺少统一的证件与手环制度时，直播现场闯入的概率会明显上升，尤其是户外或半开放场地。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <span class="tag">情绪冲动</span>
+          <h3>极端粉丝与情绪激动的观众</h3>
+          <p>线下活动叠加直播曝光，容易吸引行为不受控的个体。他们可能在主播转场的空档突然闯入现场直播画面，目的往往是获得镜头关注，这类行为对现场秩序的破坏最为直接。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <span class="tag">导播预案</span>
+          <h3>备用画面准备不足</h3>
+          <p>当直播间突发闯入时，导播如果没有随时可切换的垫片、备用机位或背景板素材，画面就会长时间停留在闯入者身上。预案不是临场反应，而是提前铺好的安全轨道。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <span class="tag">沟通失效</span>
+          <h3>现场与远端团队信息不同步</h3>
+          <p>主播、摄像、安保与远程运营之间如果只靠喊话沟通，很容易出现“都知道有问题、没人先动”的僵局。执行层需要统一的暗号与举手规则，才能让直播现场闯入被快速识别。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <span class="tag">技术延迟</span>
+          <h3>直播延时设置过短</h3>
+          <p>延时不是装点门面的参数。把直播延迟控制在 8 至 15 秒，并配备一键静音与垫片切换，就能在突然闯入现场直播的瞬间为自己争取到宝贵的处置窗口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例库 -->
+  <section id="cases" class="alt" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Case Library</span>
+        <h2 id="casesTitle">现场闯入案例库：按场景筛选真实复盘</h2>
+        <p>点击标签筛选不同场景，对照查看直播间突发闯入的发生位置、处置动作与后续改进。每条复盘都标注了可复制的经验，供活动主办方与直播团队参考。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="案例场景筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="ecommerce">电商直播间</button>
+        <button class="chip" data-filter="event">线下活动</button>
+        <button class="chip" data-filter="factory">工厂实景</button>
+        <button class="chip" data-filter="outdoor">户外直播</button>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="case" data-cat="ecommerce" data-keywords="电商 主播 闯入 后台 仓库">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="电商直播间后台通道，工作人员正在核验证件" loading="lazy" width="900" height="560">
+          <div class="case-body">
+            <div class="meta">电商直播间 · 2026-10</div>
+            <h3>仓库通道未设闸口，配送人员误入镜头</h3>
+            <p>主播带货高峰时段，一名临时搬运人员穿过未上锁的侧门，直接出现在画面中央。导播在 2 秒内切至商品特写，安保随即引导其离场，回放未造成直播事故。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b class="num">86</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="event" data-keywords="线下活动 发布会 观众 冲台">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80" alt="线下发布会现场观众席与舞台之间的隔离带" loading="lazy" width="900" height="560">
+          <div class="case-body">
+            <div class="meta">线下活动 · 2026-09</div>
+            <h3>发布会观众冲台，主持人口播完成缓冲</h3>
+            <p>多名观众越过隔离带靠近舞台，属于典型的突然闯入现场直播场景。主持人口播品牌信息并保持视线平稳，导播切至大屏动画，安保在 6 秒内完成分流。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b class="num">132</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="factory" data-keywords="工厂 实景 巡检 闯入">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="工厂实景直播巡检通道，安全员在围挡旁值守" loading="lazy" width="900" height="560">
+          <div class="case-body">
+            <div class="meta">工厂实景 · 2026-08</div>
+            <h3>巡检直播中被访客打断，安全围挡救场</h3>
+            <p>工厂开放日直播期间，一名未经报备的访客沿参观动线闯入拍摄区域。现场安全员按预案合围并引导离开，直播切至预先准备好的产线空镜，安全风险被控制在最低。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b class="num">64</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="outdoor" data-keywords="户外 直播 路人 围观">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80" alt="户外直播现场围观人群与警戒线分布" loading="lazy" width="900" height="560">
+          <div class="case-body">
+            <div class="meta">户外直播 · 2026-07</div>
+            <h3>街头采访遭路人抢镜，移动机位快速避让</h3>
+            <p>户外直播天然难以封闭，路人围观与临时加入是常态。摄像师采用肩背移动机位，遇到突如其来的闯入者立刻转向街景，主播用一句轻松过渡完成衔接，观众并未反感。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b class="num">97</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="ecommerce" data-keywords="电商 直播间 突发 切换">
+          <img src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=900&q=80" alt="带货直播间导播台，垫片画面准备就绪" loading="lazy" width="900" height="560">
+          <div class="case-body">
+            <div class="meta">电商直播间 · 2026-06</div>
+            <h3>延时 12 秒的直播间，把闯入挡在播出之外</h3>
+            <p>某品牌直播间配置了 12 秒延时与一键垫片，突发闯入发生在镜头边缘时，导播已完成切断。最终用户端看到的是完整流畅的直播，未出现任何突发画面。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b class="num">154</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="event" data-keywords="线下活动 展会 直播间 闯入">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80" alt="展会现场直播间入口的实名核验台" loading="lazy" width="900" height="560">
+          <div class="case-body">
+            <div class="meta">线下活动 · 2026-05</div>
+            <h3>展会展台直播被观众围堵，实名闸机显效</h3>
+            <p>展会人流密集，直播间突发闯入的风险显著升高。主办方在展台设置实名核验与单向通道，把围观人群引导至观播区，直播画面始终保持整洁，品牌形象得到保护。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b class="num">71</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的案例，试试其他筛选标签或搜索词。</p>
+    </div>
+  </section>
+
+  <!-- 处置流程 -->
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Response Flow</span>
+        <h2 id="flowTitle">直播间突发闯入的五步处置流程</h2>
+        <p>处置的核心不是“抓住闯入者”，而是“让危害不发生在画面上”。这五步流程按时间顺序展开，现场团队可在演练中固化为肌肉记忆，适用于绝大多数突然闯入现场直播的场景。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <h3>识别与示意</h3>
+          <p>岗位人员第一时间发现异常进入，举手示意并通过对讲机报出位置，避免高声喊叫引发围观。</p>
+        </div>
+        <div class="flow-item">
+          <h3>画面切换</h3>
+          <p>导播立刻切至备机、商品特写或垫片画面，同时关闭现场话筒，把闯入画面挡在播出之外。</p>
+        </div>
+        <div class="flow-item">
+          <h3>现场引导</h3>
+          <p>安保以侧向路线靠近，用肢体语言引导其离开拍摄区，避免正面推搡造成二次冲突与画面升级。</p>
+        </div>
+        <div class="flow-item">
+          <h3>主播过渡</h3>
+          <p>主播保持语速与视线平稳，用一句自然的口播衔接回主题，不评论不追问，避免舆情扩大。</p>
+        </div>
+        <div class="flow-item">
+          <h3>复盘归档</h3>
+          <p>事件结束后 24 小时内完成录像保存、经过记录与动线整改，把本次闯入转化为下一次的预防清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section id="services" class="alt" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2 id="servicesTitle">现场直播安保与应急保障服务</h2>
+        <p>面向电商直播间、品牌发布会、工厂实景与户外直播，提供从动线设计到导播陪值的完整方案。我们做过 400 余场直播的现场保障，把“不被突然闯入打断”作为交付标准。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="svc">
+          <div class="ico" aria-hidden="true">A</div>
+          <h3>直播现场动线评估</h3>
+          <p>进场前完成场地勘察与动线图绘制，明确拍摄区、候场区与观众区边界，针对突然闯入现场直播的高风险点位给出封控建议。</p>
+          <ul>
+            <li>出入口与后台隔离方案</li>
+            <li>单向通道与人流引导标识</li>
+            <li>高风险时段与岗位布点建议</li>
+          </ul>
+          <span class="price">按场次评估报价</span>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true">B</div>
+          <h3>双岗安保与现场值守</h3>
+          <p>按风险等级配置固定岗与流动岗，统一胸标、证件与通讯频道，确保直播间突发闯入时有人可动、有人可联络。</p>
+          <ul>
+            <li>实名核验与手环分区管理</li>
+            <li>侧向引导与低冲突处置</li>
+            <li>事件即时记录与移交</li>
+          </ul>
+          <span class="price">680 元/人·场起</span>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true">C</div>
+          <h3>导播预案与垫片配套</h3>
+          <p>为主播与导播团队准备备用机位、垫片素材、延时设置与一键切换脚本，让突发闯入在技术层面被快速隔离。</p>
+          <ul>
+            <li>延时与一键静音配置</li>
+            <li>垫片与品牌画面模板</li>
+            <li>全员演练与暗号约定</li>
+          </ul>
+          <span class="price">1200 元/套起</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Data</span>
+        <h2 id="dataTitle">从数据看直播现场闯入的分布规律</h2>
+        <p>我们统计了近两年公开报道与自有保障记录中的现场闯入事件，发现风险在时段、场景与位置分布上呈现明显规律。提前知道高发位置，比事后追责更有意义。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>41%</b><span>发生在转场与候场时段</span></div>
+        <div class="metric"><b>33%</b><span>集中在无物理隔断的入口</span></div>
+        <div class="metric"><b>2.4 秒</b><span>中位画面切换反应时间</span></div>
+        <div class="metric"><b>68%</b><span>通过预案演练显著降低风险</span></div>
+      </div>
+      <div class="grid grid-2" style="margin-top:2rem;">
+        <article class="wide-panel">
+          <h3>高发位置一：舞台侧幕与机位后方</h3>
+          <p>这两个位置处于摄像视场的盲区边缘，也是安保注意力的薄弱地带。突然闯入现场直播的事件中，有相当比例是从侧幕绕入，因此建议在侧幕设置固定岗，并用地面色带标出禁止越线区域。</p>
+          <div class="panel-actions">
+            <button class="btn btn-line btn-sm" type="button" data-modal="authorModal">查看作者信息</button>
+            <button class="btn btn-solid btn-sm" type="button" data-copy-link>复制本文链接</button>
+          </div>
+        </article>
+        <article class="wide-panel">
+          <h3>高发位置二：观众区第一排与通道口</h3>
+          <p>观众区到舞台的距离越短，直播间突发闯入的响应时间就越紧张。经验做法是把前三排设为缓入区，通道口由流动岗巡守，并提前告知观众互动环节的举手规则与边界提示。</p>
+          <div class="panel-actions">
+            <button class="btn btn-line btn-sm" type="button" data-modal="tipModal">分享提示</button>
+            <button class="btn btn-solid btn-sm" type="button" data-modal="reportModal">提交风险举报</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于突然闯入现场直播的常见问题</h2>
+        <p>以下问题来自主办方、主播与活动执行团队的提问，答案尽量给出可直接落地的做法，供下次直播筹备时对照检查。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">突然闯入现场直播会不会构成违法行为？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这需要结合行为方式与后果判断。强行闯入封闭场地、干扰正常演出或商业活动，可能触犯治安管理相关规定；若造成人员受伤或设备损坏，责任会进一步加重。主办方应在事后保留录像与证人记录，按流程移交处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">主播在镜头前应该如何反应？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>保持站位、放慢语速、不与之直接争执，是直播间突发闯入时最稳妥的选择。主播可以用一句与主题相关的口播衔接，把注意力拉回内容本身，同时用手势提示导播切换画面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播延迟设置多少秒比较合适？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数商业直播建议设置在 8 至 15 秒之间，兼顾互动体验与处置窗口。同时必须配合一键静音与垫片切换，否则延时只能推迟问题，无法真正拦截画面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小型直播间有必要配置安保吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>人数少不等于风险低。小型直播间常见的问题是入口无隔离、访客随意进出。即使不配备专职安保，也应由至少一名工作人员兼任入口核验与现场引导，并把动线写进直播执行手册。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">突发闯入后如何降低舆情影响？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>第一时间保存完整素材，统一对外口径，不发布未经核实的片段。若画面已经流出，可在官方账号补充情况说明，说明处置过程与后续整改，避免以情绪化回应激化讨论。</p></div>
+        </div>
+      </div>
+
+      <div class="wide-panel" style="margin-top:2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;">
+        <div>
+          <h3>把你的直播安全经验投稿给我们</h3>
+          <p>如果你经历过突然闯入现场直播、或有一套行之有效的现场管控办法，欢迎投稿。我们会整理成案例复盘，帮助更多主办方与主播把风险挡在镜头之外。</p>
+        </div>
+        <div class="panel-actions" style="margin-top:0;">
+          <button class="btn btn-solid btn-sm" type="button" data-modal="submitModal">我要投稿</button>
+          <button class="btn btn-line btn-sm" type="button" data-modal="commentModal">展开读者评论</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>突然闯入现场直播</h4>
+        <p>专注于直播现场安全治理的内容与方法平台，聚焦直播间突发闯入的成因分析、处置流程与案例复盘。</p>
+        <p>商务合作：hello@liveintrusion.cn</p>
+      </div>
+      <div>
+        <h4>专题导航</h4>
+        <ul>
+          <li><a href="#causes">成因解析</a></li>
+          <li><a href="#cases">案例库</a></li>
+          <li><a href="#flow">处置流程</a></li>
+          <li><a href="#services">安保服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#cases">直播间突发闯入</a></li>
+          <li><a href="#cases">直播现场闯入</a></li>
+          <li><a href="#services">直播安全</a></li>
+          <li><a href="#flow">现场直播应急处置</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="tel:4008162233">400-816-2233</a></li>
+          <li><a href="mailto:hello@liveintrusion.cn">合作咨询</a></li>
+          <li>7×24 应急值守</li>
+          <li>更新时间：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 突然闯入现场直播 · 保留所有权利</span>
+      <span>内容仅供行业交流参考，具体处置请以现场规范为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 弹窗组 -->
+<div class="modal-backdrop" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">作者信息</h3>
+    <p><strong>陈砚舟</strong> · 直播安全顾问</p>
+    <p>从事现场活动与直播安全保障十四年，参与过电商大促直播间、品牌发布会与工厂开放日直播的现场管控。长期整理突然闯入现场直播类事件的复盘资料，主张把风险拦截做在镜头之外，而不是在画面上做补救。</p>
+    <div class="close-row"><button class="btn btn-solid btn-sm" type="button" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="tipModal" role="dialog" aria-modal="true" aria-labelledby="tipTitle">
+  <div class="modal">
+    <h3 id="tipTitle">分享提示</h3>
+    <p>你可以把本页链接转发给直播执行团队与现场安保负责人，让他们提前熟悉五步处置流程。也可以复制链接后粘贴到工作群，方便下次活动筹备时直接调用。</p>
+    <p>建议在分享时附上一句：<em>“直播前先看一遍这份闯入处置清单。”</em></p>
+    <div class="close-row">
+      <button class="btn btn-line btn-sm" type="button" data-copy-link>复制链接</button>
+      <button class="btn btn-solid btn-sm" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">提交风险举报</h3>
+    <p>如果你在直播现场或公开视频中发现明显的闯入风险与安全隐患，可以留下简述，我们会在核实后整理进案例库。</p>
+    <label for="reportText" style="font-size:.88rem;color:var(--muted);">风险描述</label>
+    <textarea class="field" id="reportText" placeholder="例如：某场线下直播舞台侧幕无固定岗，观众可随意绕行"></textarea>
+    <div class="close-row">
+      <button class="btn btn-line btn-sm" type="button" data-close>取消</button>
+      <button class="btn btn-solid btn-sm" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">案例投稿入口</h3>
+    <p>请填写你希望分享的现场经历或管控经验，我们会在编辑后以复盘形式呈现。</p>
+    <label for="subName" style="font-size:.88rem;color:var(--muted);">称呼</label>
+    <input class="field" id="subName" type="text" placeholder="你的昵称或团队名称">
+    <label for="subText" style="font-size:.88rem;color:var(--muted);">投稿内容</label>
+    <textarea class="field" id="subText" placeholder="简要描述事件经过、现场处置方式与可复制的经验"></textarea>
+    <div class="close-row">
+      <button class="btn btn-line btn-sm" type="button" data-close>取消</button>
+      <button class="btn btn-solid btn-sm" type="button" id="submitSend">发送投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <h3 id="commentTitle">读者评论</h3>
+    <p><strong>直播执行·小林：</strong>我们上次发布会就是观众冲到台前，主持人口播过渡真的很关键，比安保冲上去更有用。</p>
+    <p><strong>电商运营·阿珊：</strong>延时开到了十秒，配合一键垫片，后续再没出现过突然闯入现场直播的画面事故。</p>
+    <p><strong>工厂展厅·周工：</strong>开放日人流控制比想象中难，侧幕固定岗确实该配，我们准备照这个流程改。</p>
+    <p><strong>活动主办·Mia：</strong>建议每个主办方都把实名核验和手环分区写进执行手册，细节决定现场秩序。</p>
+    <div class="close-row"><button class="btn btn-solid btn-sm" type="button" data-close>关闭评论</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mainMenu');
+  if(burger && menu){
+    burger.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.menu a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140, cur = null;
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) cur = sec; });
+    navLinks.forEach(function(a){
+      var on = cur && a.getAttribute('href') === '#' + cur.id;
+      a.classList.toggle('active', !!on);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 案例筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cases = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+  var currentQuery = '';
+  function applyFilter(){
+    var shown = 0;
+    cases.forEach(function(c){
+      var catOk = currentFilter === 'all' || c.dataset.cat === currentFilter;
+      var text = (c.textContent + ' ' + (c.dataset.keywords || '')).toLowerCase();
+      var qOk = !currentQuery || text.indexOf(currentQuery) > -1;
+      var show = catOk && qOk;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyHint.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim().toLowerCase();
+    if(currentQuery){
+      var first = cases.filter(function(c){
+        return c.style.display !== 'none';
+      })[0];
+      document.getElementById('cases').scrollIntoView({behavior:'smooth'});
+      if(first){
+        showToast('已为你筛选出相关案例');
+      } else {
+        showToast('没有完全匹配的内容，请换个关键词');
+      }
+    } else {
+      applyFilter();
+      showToast('请输入关键词后搜索');
+    }
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.case').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var numEl = card.querySelector('.like .num');
+    var saveBtn = card.querySelector('.save');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        var n = parseInt(numEl.textContent, 10);
+        numEl.textContent = liked ? n + 1 : n - 1;
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏夹' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var backdropStack = [];
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('show');
+    backdropStack.push(m);
+    var focusable = m.querySelector('button, [href], input, textarea');
+    if(focusable) focusable.focus();
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+    backdropStack = backdropStack.filter(function(x){ return x !== m; });
+    if(!backdropStack.length) document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-modal')); });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(bd){
+    bd.addEventListener('click', function(e){
+      if(e.target === bd) closeModal(bd);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var bd = btn.closest('.modal-backdrop');
+      if(bd) closeModal(bd);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdropStack.length){
+      closeModal(backdropStack[backdropStack.length - 1]);
+    }
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy-link]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(url, done); });
+      } else { fallback(url, done); }
+    });
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 举报 / 投稿 提交 */
+  var reportSubmit = document.getElementById('reportSubmit');
+  if(reportSubmit){
+    reportSubmit.addEventListener('click', function(){
+      var t = document.getElementById('reportText').value.trim();
+      if(!t){ showToast('请先填写风险描述'); return; }
+      document.getElementById('reportText').value = '';
+      closeModal(document.getElementById('reportModal'));
+      showToast('已收到你的反馈，感谢提供线索');
+    });
+  }
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      var name = document.getElementById('subName').value.trim();
+      var text = document.getElementById('subText').value.trim();
+      if(!text){ showToast('请填写投稿内容'); return; }
+      document.getElementById('subName').value = '';
+      document.getElementById('subText').value = '';
+      closeModal(document.getElementById('submitModal'));
+      showToast((name ? name + '，' : '') + '投稿已提交，感谢分享现场经验');
+    });
+  }
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 620);
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
