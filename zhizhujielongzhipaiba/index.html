@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜘蛛接龙纸牌_经典纸牌游戏与单机玩法_蜘蛛纸牌规则攻略</title>
+<meta name="description" content="蜘蛛接龙纸牌是经典的单机纸牌游戏，本文介绍蜘蛛接龙纸牌规则、难度选择、通关技巧与新手建议，帮你更快上手并享受纸牌乐趣。">
+<meta name="keywords" content="蜘蛛接龙纸牌,蜘蛛纸牌规则,单机纸牌游戏,纸牌通关技巧">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhizhu-jielong.example/">
+<meta property="og:title" content="蜘蛛接龙纸牌_经典纸牌游戏与单机玩法_蜘蛛纸牌规则攻略">
+<meta property="og:description" content="蜘蛛接龙纸牌规则、难度选择、通关技巧与新手建议，帮你更快上手并享受纸牌乐趣。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5c55;
+  --brand-deep:#0a3f3a;
+  --brand-soft:#e3f2ef;
+  --accent:#c8862a;
+  --accent-soft:#fdf3e3;
+  --ink:#18272a;
+  --ink-2:#41575b;
+  --ink-3:#6c8285;
+  --line:#d5e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(10,63,58,.08);
+  --shadow-hover:0 14px 34px rgba(10,63,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.2rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+}
+.logo .card-mark{
+  width:34px;height:44px;border-radius:7px;
+  background:linear-gradient(160deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;
+  font-size:1rem;font-weight:700;
+  box-shadow:var(--shadow);
+  position:relative;
+}
+.logo .card-mark::after{
+  content:"";position:absolute;inset:5px;border:1px solid rgba(255,255,255,.4);border-radius:4px;
+}
+.logo span{white-space:nowrap}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.35rem;line-height:1;
+  padding:.45rem .7rem;border-radius:10px;cursor:pointer;
+}
+.primary-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.primary-nav a:hover,
+.primary-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.primary-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(15,92,85,.16),transparent 70%),
+    radial-gradient(800px 380px at 92% 0%,rgba(200,134,42,.16),transparent 70%),
+    linear-gradient(180deg,#eef7f5,#f4f8f7 70%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#8a5a12;
+  border:1px solid #efd9b4;border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;font-weight:700;letter-spacing:.05em;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.01em;
+  color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--accent-soft)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.hero-stats{
+  display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;
+  padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+
+/* card illustration */
+.card-fan{
+  position:relative;height:290px;display:grid;place-items:center;
+}
+.paper-card{
+  position:absolute;width:118px;height:164px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:.6rem .7rem;font-weight:800;font-size:1.05rem;
+  transition:transform .35s cubic-bezier(.2,.8,.3,1.2),box-shadow .3s;
+}
+.paper-card .suit{font-size:1.05rem;opacity:.78;text-align:right}
+.paper-card.red{color:#b5303a}
+.paper-card.dark{color:var(--brand-deep)}
+.paper-card.c1{transform:translate(-96px,18px) rotate(-13deg)}
+.paper-card.c2{transform:translate(-48px,-4px) rotate(-6deg)}
+.paper-card.c3{transform:translate(0,-14px) rotate(0deg);z-index:3}
+.paper-card.c4{transform:translate(48px,-4px) rotate(6deg)}
+.paper-card.c5{transform:translate(96px,18px) rotate(13deg)}
+.card-fan:hover .c1{transform:translate(-118px,26px) rotate(-17deg)}
+.card-fan:hover .c2{transform:translate(-60px,-2px) rotate(-8deg)}
+.card-fan:hover .c3{transform:translate(0,-26px) rotate(0deg);box-shadow:var(--shadow-hover)}
+.card-fan:hover .c4{transform:translate(60px,-2px) rotate(8deg)}
+.card-fan:hover .c5{transform:translate(118px,26px) rotate(17deg)}
+
+/* sections */
+section{scroll-margin-top:78px}
+.section{padding:3.2rem 1.2rem}
+.wrap{max-width:1180px;margin:0 auto}
+.section-head{margin-bottom:1.8rem}
+.section-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;margin:0 0 .35rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .55rem;color:var(--brand-deep);line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-2);max-width:60em}
+
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8d3}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;margin-bottom:.6rem;
+}
+
+/* rules list */
+.rules-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.step-list{list-style:none;margin:0;padding:0;counter-reset:step}
+.step-list li{
+  position:relative;padding:0 0 1.15rem 3.2rem;counter-increment:step;
+}
+.step-list li::before{
+  content:counter(step);position:absolute;left:0;top:.05rem;
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;box-shadow:var(--shadow);
+}
+.step-list li::after{
+  content:"";position:absolute;left:1.05rem;top:2.2rem;bottom:.1rem;width:2px;
+  background:linear-gradient(var(--line),transparent);
+}
+.step-list li:last-child::after{display:none}
+.step-list h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.step-list p{margin:0;color:var(--ink-2);font-size:.93rem}
+.aside-panel{
+  background:linear-gradient(165deg,#0f5c55,#0a3f3a);
+  color:#e8f4f2;border-radius:var(--radius);padding:1.6rem 1.5rem;
+  box-shadow:var(--shadow-hover);
+}
+.aside-panel h3{margin-top:0;color:#fff;font-size:1.1rem}
+.aside-panel p{font-size:.93rem;color:#c9e2de}
+.aside-panel ul{margin:.8rem 0 0;padding-left:1.15rem;font-size:.92rem;color:#d7ebe8}
+.aside-panel ul li{margin-bottom:.4rem}
+.aside-panel .chip-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.aside-panel .chip{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:999px;padding:.22rem .7rem;font-size:.8rem;color:#e8f4f2;
+}
+
+/* difficulty cards */
+.diff-card{position:relative;overflow:hidden}
+.diff-card .badge{
+  position:absolute;top:0;right:0;background:var(--accent-soft);color:#8a5a12;
+  font-size:.75rem;font-weight:800;padding:.28rem .75rem;border-bottom-left-radius:12px;
+}
+.diff-card .meta{display:flex;gap:1rem;margin-top:.85rem;font-size:.82rem;color:var(--ink-3)}
+.diff-card .meta b{color:var(--brand);font-size:1rem;display:block}
+
+/* filter + articles */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem;
+}
+.filter-label{font-weight:700;color:var(--ink-2);font-size:.9rem;margin-right:.2rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;align-items:center;
+}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.48rem .85rem;
+  border:1px solid var(--line);border-radius:10px;min-width:12rem;color:var(--ink);
+  background:#fff;transition:border-color .2s;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,92,85,.12)}
+.article-card{
+  display:flex;flex-direction:column;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.article-card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.article-card:hover .thumb img{transform:scale(1.05)}
+.article-card .body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-card .cat{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.article-card h3{margin:0;font-size:1.02rem;color:var(--brand-deep);line-height:1.45}
+.article-card p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.article-card .actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:.35rem;
+  padding-top:.75rem;border-top:1px solid var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  padding:.32rem .62rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.liked{background:#fdecec;border-color:#f3c0c0;color:#b5303a}
+.icon-btn.saved{background:var(--accent-soft);border-color:#e8cc9c;color:#8a5a12}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);
+  padding:2.2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.75rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.15rem;
+}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* quotes / testimonials */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.quote-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);position:relative;
+  transition:transform .22s,box-shadow .25s;
+}
+.quote-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.quote-card::before{
+  content:"“";position:absolute;top:.3rem;right:1rem;font-size:3.2rem;
+  color:var(--brand-soft);line-height:1;font-family:Georgia,serif;
+}
+.quote-card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem;position:relative;z-index:1}
+.quote-card .who{display:flex;align-items:center;gap:.6rem}
+.quote-card .avatar{
+  width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none;
+}
+.quote-card .who b{display:block;font-size:.9rem;color:var(--brand-deep)}
+.quote-card .who span{font-size:.78rem;color:var(--ink-3)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#eaf5f3;border-radius:22px;padding:2.2rem 2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.cta-band h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0;color:#c9e2de;font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:12rem;font-family:inherit;font-size:.92rem;
+  padding:.72rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;
+}
+.cta-form input::placeholder{color:#bfdcd8}
+.cta-form input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.2)}
+.cta-form button{
+  background:var(--accent);color:#201306;border:none;border-radius:12px;
+  padding:.72rem 1.3rem;font-weight:800;cursor:pointer;font-family:inherit;font-size:.92rem;
+  transition:transform .16s,filter .2s;
+}
+.cta-form button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.cta-note{font-size:.8rem;color:#b3d4cf;margin-top:.6rem}
+
+/* footer */
+.site-footer{
+  background:#0a3f3a;color:#bfdcd8;margin-top:3rem;padding:2.6rem 1.2rem 1.4rem;
+}
+.footer-grid{
+  max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.85;color:#a9cdc8}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#cfe6e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#8fb8b3;
+}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.15rem;border-radius:12px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-hover);z-index:200;
+  transition:transform .3s cubic-bezier(.2,.8,.3,1.2);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,35,33,.55);z-index:150;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.5rem 1.5rem 1.35rem;box-shadow:var(--shadow-hover);
+  transform:translateY(16px) scale(.97);transition:transform .28s;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.15rem}
+.modal p{margin:0 0 .8rem;color:var(--ink-2);font-size:.93rem}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal .btn{padding:.55rem 1.1rem}
+.field{margin-bottom:.8rem}
+.field label{display:block;font-size:.85rem;font-weight:700;color:var(--ink-2);margin-bottom:.3rem}
+.field input,.field textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.6rem .8rem;
+  border:1px solid var(--line);border-radius:10px;color:var(--ink);background:#fff;
+}
+.field textarea{min-height:90px;resize:vertical}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,92,85,.12)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s;font-family:inherit;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 1.2rem}
+  .card-fan{height:250px;order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:repeat(2,1fr)}
+  .rules-layout{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .primary-nav.open{max-height:420px}
+  .primary-nav ul{flex-direction:column;padding:.6rem 1.2rem 1rem;gap:.15rem}
+  .primary-nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2,.grid-4,.quote-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .paper-card{width:96px;height:134px;font-size:.92rem}
+  .paper-card.c1{transform:translate(-74px,16px) rotate(-13deg)}
+  .paper-card.c2{transform:translate(-38px,-4px) rotate(-6deg)}
+  .paper-card.c4{transform:translate(38px,-4px) rotate(6deg)}
+  .paper-card.c5{transform:translate(74px,16px) rotate(13deg)}
+  .section{padding:2.4rem 1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蜘蛛接龙纸牌",
+  "url":"https://www.zhizhu-jielong.example/",
+  "description":"蜘蛛接龙纸牌是经典的单机纸牌游戏，本文介绍蜘蛛接龙纸牌规则、难度选择、通关技巧与新手建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"蜘蛛接龙纸牌"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhizhu-jielong.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"蜘蛛接龙纸牌一副牌还是两副牌？","acceptedAnswer":{"@type":"Answer","text":"标准玩法使用两副扑克牌共一百零八张，也有单副牌的五十四张简化版本，牌数不同会影响空列数量与通关难度。"}},
+    {"@type":"Question","name":"蜘蛛接龙纸牌一局大约需要多久？","acceptedAnswer":{"@type":"Answer","text":"单色难度新手十分钟左右可通一局，双色难度通常二十到四十分钟，四色难度可能需要一小时以上。"}},
+    {"@type":"Question","name":"为什么经常提示无路可走？","acceptedAnswer":{"@type":"Answer","text":"多数情况是前期空列用得太早、同花顺子没有及时收走，导致发牌后衔接不上，需要更重视空列管理。"}},
+    {"@type":"Question","name":"蜘蛛接龙纸牌可以撤销吗？","acceptedAnswer":{"@type":"Answer","text":"绝大多数版本都支持撤销操作，建议在关键决策前谨慎移动，避免频繁撤销打断节奏。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="蜘蛛接龙纸牌首页">
+      <span class="card-mark" aria-hidden="true">♠</span>
+      <span>蜘蛛接龙纸牌</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或折叠导航" aria-expanded="false">☰</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">玩法概览</a></li>
+        <li><a href="#rules">游戏规则</a></li>
+        <li><a href="#difficulty">难度选择</a></li>
+        <li><a href="#skills">通关技巧</a></li>
+        <li><a href="#notes">资讯与点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">经典单人纸牌 · 2026 年版</span>
+        <h1 id="hero-title">蜘蛛接龙纸牌：把耐心与逻辑摊开在<em>十列牌面</em>之间</h1>
+        <p class="lead">
+          提起单人纸牌，很多人先想到会翻牌的接龙，而真正让人反复坐下来思考的，往往是蜘蛛接龙纸牌。
+          它用十列牌面、一百零八张牌和有限的五次发牌，构建出一局局可以推演、可以复盘、也可以亲手整理的纸牌局面。
+          本文系统梳理蜘蛛接龙纸牌的规则细节、难度梯级、通关方法与实战技巧，适合刚接触单机纸牌游戏的新手，也适合已经玩过不少局的老玩家查漏补缺。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">先看规则</a>
+          <a class="btn btn-ghost" href="#skills">直接学技巧</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>108</strong><span>标准牌张数</span></div>
+          <div><strong>10</strong><span>初始列数</span></div>
+          <div><strong>5</strong><span>剩余发牌次数</span></div>
+          <div><strong>3</strong><span>可选难度等级</span></div>
+        </div>
+      </div>
+      <div class="card-fan" aria-hidden="true">
+        <div class="paper-card dark c1"><span>A</span><span class="suit">♠</span></div>
+        <div class="paper-card red c2"><span>7</span><span class="suit">♥</span></div>
+        <div class="paper-card dark c3"><span>Q</span><span class="suit">♣</span></div>
+        <div class="paper-card red c4"><span>3</span><span class="suit">♦</span></div>
+        <div class="paper-card dark c5"><span>K</span><span class="suit">♠</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">关于这项纸牌游戏</p>
+        <h2 id="intro-title">蜘蛛接龙纸牌是什么，为何它比想象中更耐玩</h2>
+        <p>蜘蛛接龙纸牌属于单人纸牌游戏的分支，目标是把散落在十列中的牌按照同花色、从大到小的顺序整理完毕，整组收走。它不需要对手，也不依赖运气到底，更多考验的是读牌、记忆和小步推演的能力。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">♣</div>
+          <h3>目标清晰，反馈即时</h3>
+          <p>只要把同花色从 K 排到 A 并收走一组，牌面立刻变得清爽。蜘蛛接龙纸牌的每一步都能看到结果，这种即时反馈是很多单机纸牌游戏难以替代的魅力。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">♥</div>
+          <h3>难度分层，循序渐进</h3>
+          <p>单色、双色、四色三种难度覆盖了从入门到进阶的全部阶段。新手可以先在单色局面熟悉发牌节奏，再逐步挑战花色更多、判断更细的蜘蛛纸牌规则变体。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">♦</div>
+          <h3>碎片时间，随处可玩</h3>
+          <p>一局蜘蛛接龙纸牌可以短至十分钟，也可以细水长流地推演半小时以上。通勤路上、午休间隙、睡前十分钟，都是整理牌面的好时机。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">♠</div>
+          <h3>逻辑密度适中</h3>
+          <p>它不像棋类那样要求长期深算，也不像纯靠碰运气的纸牌那样缺少掌控感。玩家每个回合只需权衡两三步，长期练习后读牌速度会明显提升。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>适合复盘与分享</h3>
+          <p>一盘结束后回看自己的发牌顺序与空列使用，往往能发现大量可改进的地方。这也是蜘蛛接龙纸牌常年拥有稳定爱好者群体的原因之一。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✧</div>
+          <h3>老小皆宜的规则</h3>
+          <p>只要认识扑克牌的点数与花色，几分钟就能理解蜘蛛接龙纸牌的基础操作。规则门槛低，深度却足够支撑长期兴趣。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">蜘蛛纸牌规则</p>
+        <h2 id="rules-title">五步理解完整流程：从发牌到收组</h2>
+        <p>标准蜘蛛接龙纸牌的流程并不复杂，真正需要留意的是落牌条件与空列的使用。下面按实际操作顺序拆解，方便新手照着走一遍。</p>
+      </div>
+      <div class="rules-layout">
+        <ol class="step-list">
+          <li>
+            <h3>开局发牌</h3>
+            <p>使用两副扑克牌共一百零八张，洗牌后发到十列中。前四列各六张，后六列各五张，每列最上面一张正面朝上，其余为暗牌。剩下的牌堆留作后续发牌使用。</p>
+          </li>
+          <li>
+            <h3>按顺序落牌</h3>
+            <p>任何一张牌或一组连续牌，都可以移动到点数比它大一位的牌下方。例如红桃八可以放到红桃九、黑桃九、梅花九或方块九下面，花色本身不限制落牌。</p>
+          </li>
+          <li>
+            <h3>移动连续牌组</h3>
+            <p>当一列中出现同花色、点数连续且已翻开的牌时，可以整组移动。这也是蜘蛛接龙纸牌中形成“发展空间”的关键，连续组越长，后续调整越灵活。</p>
+          </li>
+          <li>
+            <h3>翻动暗牌与利用空列</h3>
+            <p>移走牌后下方暗牌自动翻开。当某一列被清空，就形成一个空列，任何牌都可以放进去。空列数量有限，往往决定了一局能走多远。</p>
+          </li>
+          <li>
+            <h3>发牌与收组</h3>
+            <p>当牌面无法继续移动时，从牌堆发一轮牌，每列各补一张。集齐同花色 K 到 A 的完整顺序后自动收走，共收走八组即为通关。</p>
+          </li>
+        </ol>
+        <aside class="aside-panel" aria-label="规则要点提示">
+          <h3>容易忽略的三个细节</h3>
+          <p>规则看起来简单，但下面这三点在实际对局中影响很大。</p>
+          <ul>
+            <li>发牌前必须保证十列都非空，否则无法发牌，这也是很多局面卡死的直接原因。</li>
+            <li>整组移动必须是同花色连续，混色连续牌不能被当作整体搬走。</li>
+            <li>空列不是越多越好，过早用满空列会压缩后续的腾挪空间。</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">十列布局</span>
+            <span class="chip">五次发牌</span>
+            <span class="chip">八组收牌</span>
+            <span class="chip">可整组移动</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="difficulty" aria-labelledby="difficulty-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">难度选择</p>
+        <h2 id="difficulty-title">单色、双色与四色：三种难度该怎么挑</h2>
+        <p>难度差异来自花色的数量。花色越多，可以拼接的同花色连续组越少，判断成本越高。选择合适难度，比一味上高难度更容易进步。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card diff-card">
+          <span class="badge">入门推荐</span>
+          <h3>单色难度</h3>
+          <p>只使用一种花色，同色连续组容易形成，收组速度快。适合刚接触蜘蛛接龙纸牌的玩家，用来熟悉发牌节奏与空列管理。</p>
+          <div class="meta">
+            <div><b>约 10 分钟</b>单局时长</div>
+            <div><b>较低</b>操作复杂度</div>
+          </div>
+        </article>
+        <article class="card diff-card">
+          <span class="badge">主流选择</span>
+          <h3>双色难度</h3>
+          <p>两种花色交错出现，需要在拼接时留意同色顺序。多数人日常玩蜘蛛接龙纸牌选择这一档，难度与节奏比较平衡。</p>
+          <div class="meta">
+            <div><b>约 25 分钟</b>单局时长</div>
+            <div><b>中等</b>操作复杂度</div>
+          </div>
+        </article>
+        <article class="card diff-card">
+          <span class="badge">进阶挑战</span>
+          <h3>四色难度</h3>
+          <p>四种花色齐全，同色连续组极难形成，需要提前规划长远的收组路线。适合已经熟悉蜘蛛纸牌规则、追求挑战的玩家。</p>
+          <div class="meta">
+            <div><b>60 分钟以上</b>单局时长</div>
+            <div><b>较高</b>操作复杂度</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">通关技巧</p>
+        <h2 id="skills-title">从读牌到收组：六条实战技巧</h2>
+        <p>技巧不是背口诀，而是养成几个稳定的判断习惯。以下内容来自常见对局中的高频失误总结，配合蜘蛛纸牌规则理解效果更好。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一、优先翻开暗牌</h3>
+          <p>每次落牌时，先问自己哪一步能翻出最多暗牌。暗牌翻得越早，可用的信息越多，蜘蛛接龙纸牌的后续决策就越从容。</p>
+        </article>
+        <article class="card">
+          <h3>二、空列留到最后</h3>
+          <p>空列是稀缺资源，除非能立刻翻牌或收组，否则尽量不用。很多局面并非无解，而是空列在前期就被填满了。</p>
+        </article>
+        <article class="card">
+          <h3>三、盯紧同花色顺子</h3>
+          <p>同花色连续牌是可移动的“整块资产”。看到两张同色相邻的牌，要优先考虑把它们连起来，避免被别的牌隔断。</p>
+        </article>
+        <article class="card">
+          <h3>四、发牌前检查整列</h3>
+          <p>发牌前把十列快速扫一遍，确认没有遗漏的落牌机会。蜘蛛接龙纸牌的发牌次数有限，随意发牌等于浪费一次调整机会。</p>
+        </article>
+        <article class="card">
+          <h3>五、先收小牌再收大牌</h3>
+          <p>从 A 端开始收组往往比从 K 端更容易，因为小牌的位置通常更分散，先清掉它们能腾出更多空间与空列。</p>
+        </article>
+        <article class="card">
+          <h3>六、记住暗牌分布</h3>
+          <p>留意哪些列压着多张暗牌，把发牌节奏与翻牌计划对齐。蜘蛛接龙纸牌的高手往往不是算得更深，而是记得更准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">资讯与点评</p>
+        <h2 id="notes-title">蜘蛛接龙纸牌的动态、心得与阅读推荐</h2>
+        <p>这里汇总了与蜘蛛接龙纸牌相关的规则解读、玩法点评和玩家心得。可以用标签筛选，也可以直接搜索标题关键词。</p>
+      </div>
+      <div class="filter-bar">
+        <span class="filter-label">标签筛选</span>
+        <button class="tag-btn active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="规则">规则</button>
+        <button class="tag-btn" data-tag="技巧">技巧</button>
+        <button class="tag-btn" data-tag="点评">点评</button>
+        <button class="tag-btn" data-tag="心得">心得</button>
+        <div class="search-box">
+          <input type="search" id="noteSearch" placeholder="搜索标题关键词…" aria-label="搜索资讯标题">
+        </div>
+      </div>
+      <div class="grid grid-3" id="noteGrid">
+        <article class="article-card" data-tag="规则" data-title="新版发牌提示更友好，十列布局一目了然">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&w=800&q=60" alt="桌上摊开的一副扑克牌，用于演示蜘蛛接龙纸牌的十列发牌方式" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="cat">规则解读</span>
+            <h3>新版发牌提示更友好，十列布局一目了然</h3>
+            <p>近期版本在发牌前增加了空列检查提示，能直接提醒玩家哪些列需要先处理，减少因误操作而浪费发牌次数的情况。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞" data-count="28">♥ <span>28</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="技巧" data-title="用三分钟读懂整盘暗牌分布">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=800&q=60" alt="玩家手指轻点纸牌，正在推演蜘蛛接龙纸牌的落牌顺序" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="cat">技巧分享</span>
+            <h3>用三分钟读懂整盘暗牌分布</h3>
+            <p>开局后先不急于落牌，花上两三分钟记住暗牌密集的区域，后续对发牌时机的把握会明显提高，这对蜘蛛接龙纸牌很有帮助。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞" data-count="41">♥ <span>41</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="点评" data-title="为什么蜘蛛接龙纸牌比会翻牌的接龙更耐玩">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=800&q=60" alt="整齐排开的纸牌与桌面，呈现蜘蛛接龙纸牌的对局氛围" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="cat">玩法点评</span>
+            <h3>为什么蜘蛛接龙纸牌比会翻牌的接龙更耐玩</h3>
+            <p>十列牌面带来的局面复杂度更高，每次落牌都伴随着新的可能性。相比单次决策更简单的单人纸牌，它更容易让人反复坐下来推演。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞" data-count="35">♥ <span>35</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="心得" data-title="我连续三十局单色难度的复盘记录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=60" alt="纸牌与笔记本并放，记录蜘蛛接龙纸牌每一局的复盘心得" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="cat">玩家心得</span>
+            <h3>我连续三十局单色难度的复盘记录</h3>
+            <p>把每局失败的原因写下来后才发现，绝大多数翻车都发生在第五次发牌之前。养成记录习惯，是提升蜘蛛纸牌规则理解最快的方式。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞" data-count="19">♥ <span>19</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="技巧" data-title="空列管理的三种常见误区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=800&q=60" alt="纸牌呈扇形展开，示意蜘蛛接龙纸牌中空列与落牌的关系" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="cat">技巧分享</span>
+            <h3>空列管理的三种常见误区</h3>
+            <p>见空就填、空列上放大牌、把空列当作临时堆放区，是新手最常见的三种误区。理解空列的价值，胜率会有明显变化。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞" data-count="52">♥ <span>52</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-tag="规则" data-title="两副牌与单副牌版本差异对比">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=800&q=60" alt="两副纸牌摊放在桌面上，对比蜘蛛接龙纸牌不同版本的牌数差异" loading="lazy" width="800" height="450">
+          </div>
+          <div class="body">
+            <span class="cat">规则解读</span>
+            <h3>两副牌与单副牌版本差异对比</h3>
+            <p>单副牌版本节奏更快、回收组数更少，适合短时间游玩；两副牌版本空列更珍贵，更接近经典的蜘蛛接龙纸牌体验。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-label="点赞" data-count="24">♥ <span>24</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的内容，换个关键词试试看。</div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="voice-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">玩家声音</p>
+        <h2 id="voice-title">来自不同玩家的真实体验</h2>
+        <p>有人把它当作睡前放松，有人把它当作逻辑训练，也有人单纯喜欢整理牌面的爽快感。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote-card">
+          <p>下班路上玩一局单色难度，十来分钟就能完成，把牌面理顺的过程很解压。蜘蛛接龙纸牌已经成了我固定的小习惯。</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林先生</b><span>通勤玩家 · 单色难度</span></div>
+          </div>
+        </article>
+        <article class="quote-card">
+          <p>双色难度的胜率提升之后，我开始尝试四色。虽然常常卡住，但每次解开一个长顺子都很有成就感。</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周女士</b><span>进阶玩家 · 四色难度</span></div>
+          </div>
+        </article>
+        <article class="quote-card">
+          <p>我习惯把每局失败的原因记下来，慢慢发现空列管理比想象中重要得多，这也改变了我对蜘蛛纸牌规则的看法。</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈同学</b><span>复盘爱好者 · 记录三十局</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">常见问题</p>
+        <h2 id="faq-title">关于蜘蛛接龙纸牌的四个高频疑问</h2>
+        <p>点击问题即可展开答案，内容覆盖牌数、时长、卡死原因与撤销操作。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">蜘蛛接龙纸牌一副牌还是两副牌？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>标准玩法使用两副扑克牌共一百零八张，也有单副牌的五十四张简化版本。牌数不同会影响空列数量与通关难度，单副牌版本节奏更快，两副牌版本更考验整盘规划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜘蛛接龙纸牌一局大约需要多久？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>单色难度新手十分钟左右可通一局，双色难度通常二十到四十分钟，四色难度可能需要一小时以上。熟练之后单局时长会有所下降，但四色局面依然需要仔细推演。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么经常提示无路可走？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>多数情况是前期空列用得太早、同花顺子没有及时收走，导致发牌后衔接不上。建议在每一轮发牌前完整扫一遍牌面，确认没有遗漏的落牌机会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜘蛛接龙纸牌可以撤销吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>绝大多数版本都支持撤销操作。不过频繁撤销容易打断思路，建议在关键决策前多看一眼，尤其是涉及空列和发牌时机的选择。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅蜘蛛接龙纸牌周报</h2>
+          <p>每周一封，内容包含新的规则解读、玩家心得与值得一看的点评合集，不打扰，随时可退订。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subscribeForm">
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="cta-note">我们只发送与蜘蛛接龙纸牌相关的内容，不会向第三方提供你的邮箱。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>蜘蛛接龙纸牌</h4>
+      <p>专注单人纸牌游戏的内容站点，提供蜘蛛接龙纸牌规则解读、难度选择建议与通关技巧，帮助玩家在整理牌面的过程中获得持续的乐趣。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#intro">玩法概览</a></li>
+        <li><a href="#rules">游戏规则</a></li>
+        <li><a href="#difficulty">难度选择</a></li>
+        <li><a href="#skills">通关技巧</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容栏目</h4>
+      <ul>
+        <li><a href="#notes">资讯与点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#top">回到首页顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用提示</h4>
+      <ul>
+        <li>建议使用最新版浏览器浏览</li>
+        <li>页面支持键盘焦点操作</li>
+        <li>内容更新于 2026 年 12 月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 蜘蛛接龙纸牌 · 保留所有权利</span>
+    <span>关键词：蜘蛛接龙纸牌 · 蜘蛛纸牌规则 · 单机纸牌游戏</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">欢迎分享你的蜘蛛接龙纸牌心得，我们会挑选优质内容发布在资讯与点评栏目。</p>
+    <div id="modalBody">
+      <div class="field">
+        <label for="contribTitle">标题</label>
+        <input type="text" id="contribTitle" placeholder="例如：我的空列管理心得">
+      </div>
+      <div class="field">
+        <label for="contribContent">正文摘要</label>
+        <textarea id="contribContent" placeholder="简单描述你的经验或发现…"></textarea>
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮（滚动） */
+  var navLinks = Array.prototype.slice.call(primaryNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var match = current && a.getAttribute('href') === '#' + current;
+      a.classList.toggle('active', !!match);
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      ticking = true;
+      window.requestAnimationFrame(function(){
+        updateActive();
+        tickToTop();
+        ticking = false;
+      });
+    }
+  }, {passive:true});
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function tickToTop(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 + 收藏 */
+  var noteGrid = document.getElementById('noteGrid');
+  noteGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var count = parseInt(likeBtn.dataset.count, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        count -= 1;
+        span.textContent = count;
+      } else {
+        likeBtn.classList.add('liked');
+        count += 1;
+        span.textContent = count;
+        showToast('已点赞，感谢支持');
+      }
+      likeBtn.dataset.count = count;
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('noteSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .article-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === '全部' || card.dataset.tag === currentTag;
+      var kwOk = !kw || card.dataset.title.toLowerCase().indexOf(kw) !== -1
+                        || card.textContent.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalBody = document.getElementById('modalBody');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalConfirm = document.getElementById('modalConfirm');
+
+  function openModal(title, desc){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalBody.style.display = '';
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  modalConfirm.addEventListener('click', function(){
+    var t = document.getElementById('contribTitle');
+    if(t && modalBody.style.display !== 'none'){
+      if(!t.value.trim()){ showToast('请先填写标题'); return; }
+      closeModal();
+      showToast('投稿已提交，我们会尽快查看');
+    } else {
+      closeModal();
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    if(!email.value || email.value.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，感谢关注蜘蛛接龙纸牌');
+    subForm.reset();
+  });
+
+  /* 初始化 */
+  updateActive();
+  tickToTop();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
